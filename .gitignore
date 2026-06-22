@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+venv/
+env/
+
+.idea/
+.vscode/
+
+.DS_Store
+
+saved_summary_model/
